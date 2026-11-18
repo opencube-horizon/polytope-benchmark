@@ -1,4 +1,4 @@
-FROM harbor.pt.horizon-opencube.eu/ecmwf/pproc-fdb-fam:0.0.1 
+FROM harbor.pt.horizon-opencube.eu/ecmwf/pproc-fdb-fam:0.0.2 
 
 WORKDIR /home/benchmark
 RUN zypper update -y \

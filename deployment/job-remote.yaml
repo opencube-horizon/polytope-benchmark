@@ -5,9 +5,6 @@ metadata:
 spec:
   template:
     spec:
-      securityContext:
-        runAsUser: 10012 
-        runAsGroup: 20013
       affinity:
         nodeAffinity:
           requiredDuringSchedulingIgnoredDuringExecution:

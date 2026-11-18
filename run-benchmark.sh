@@ -3,7 +3,7 @@ set -e
 
 OUTPUT_DIR=bench_run
 NAME=polytope
-IMAGE=ghcr.io/opencube-horizon/polytope-benchmark@sha256:a95d0cddab768ac56ad82cfef1c43ca561f124164079722bedff802c832fce9c
+IMAGE=ghcr.io/opencube-horizon/polytope-benchmark@sha256:63c85fb5e9b7ded3cee7833ec2c023539195fe0f8a372695a4d009c3836afdbf
 SECRET=pproc-secret
 NAMESPACE=openfam
 MEMORY="20G"
@@ -22,7 +22,7 @@ if [ $FDB_TYPE = "remote" ]; then
    ARGS="[remote, $HOST, '$PORT']"
    cp deployment/job-remote.yaml job.yaml
 elif [ $FDB_TYPE = "local" ]; then
-   FAM_URI=${4:-fam://10.42.4.208:8080/pproc_test_region}
+   FAM_URI=${4:-fam://10.42.4.73:8080/ecmwf_data_region_pproc}
    ARGS="[local, ${FAM_URI}]"
    cp deployment/job-local.yaml job.yaml
 fi

@@ -38,7 +38,7 @@ spec:
       volumes:
       - name: libcxi
         hostPath:
-          path: /usr/lib64/libcxi.so.1.5.0
+          path: /usr/lib64/libcxi.so.1
           type: File
       imagePullSecrets:
         - name: "%SECRET%"
